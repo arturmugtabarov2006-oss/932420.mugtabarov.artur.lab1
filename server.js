@@ -55,5 +55,8 @@ app.use((err, req, res, next) => {
 });
 
 app.listen(PORT, () => {
+  console.log(`API: http://localhost:${PORT}`);
   console.log(`API: http://localhost:${PORT}/api/students`);
+  console.log(`API: http://localhost:${PORT}/api/students?q=Ivan`); 
+  console.log(`API:http://localhost:${PORT}/api/students/1`);
 });
